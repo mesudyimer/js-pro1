@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(14, 4, 59);
+    height: 100vh;
+}
+.container{
+    border: 1 px black solid;
+    background-color: rgb(1, 1, 17);
+    height: 500px;
+    width: 500px;
+     display: flex;
+    align-items: center;
+    justify-content:center ;
+    flex-direction: column;
+}
+#input{
+    padding: 10px;
+    background-color: transparent;
+    text-align: right;
+    margin-bottom: 20px;
+    color: white;
+}
