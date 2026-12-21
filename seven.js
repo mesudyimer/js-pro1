@@ -47,7 +47,7 @@ function sortbyprice() {
 function checksome() {
     let value = products.some(p => p.price > 40000);
 
-    result.textContent = value;
+    result.textContent= JSON.stringify(value);
 }
 
 function checkevery() {
