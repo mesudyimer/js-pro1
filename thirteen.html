@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="thirteen.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Management System</h1>
+
+        <h3>Add Student</h3>
+
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="text" id="id" placeholder="Student ID">
+        <input type="text" id="department" placeholder="Department">
+
+        <button id="addBtn" onclick="addStudent()">Add Student</button>
+
+        <h3>Search Student</h3>
+
+
+        <input type="text" id="search" placeholder="Search by name">
+        </div>
+
+        <h3>Total Students: <span id="total">0</span></h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Student ID</th>
+                    <th>Department</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentList">
+            </tbody>
+        </table>
+    
+
+    <script src="thirteen.js"></script>
+</body>
+</html>
