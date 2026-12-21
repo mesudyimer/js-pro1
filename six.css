@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 40px;
+   
+background: #2a4073;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+    font-weight: bolder;
+   
+}
+
+.cont {
+     margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+input {
+    height: 40px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #5366a5;
+    background: #172449;
+    color: white;
+    outline: none;
+}
+
+input:focus {
+    border: 1px solid gold;
+}
+
+button {
+    padding: 12px 18px;
+    border: 1px solid #5366a5;
+    border-radius: 10px;
+    color: white;
+    background: linear-gradient(135deg, #332a84, #383469);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background:  #0072ff;
+    
+}
+
+table {
+    margin: 40px ;
+    width: 85%;
+    border-collapse: collapse;
+    background: rgba(10, 20, 55, 0.7);
+   
+    
+}
+
+th {
+    background:  #0072ff;
+    padding: 16px;
+    font-size: 18px;
+}
+
+td {
+    padding: 14px;
+    text-align: center;
+    border: 1px solid #354b80;
+}
+
+tr:hover {
+    background: rgba(0, 114, 255, 0.2);
+}
+
