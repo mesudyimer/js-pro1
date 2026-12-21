@@ -7,7 +7,7 @@ const outp=document.createElement('h2');
 const error=document.createElement('p');
 function handleinput(){
     if(input1.value==""){
-error.textContent="filed can not be empty"
+error.textContent="Field can not be empty"
 result.appendChild(error);
  setTimeout(() => {
         error.textContent=""
@@ -34,12 +34,12 @@ function check01(){
     return;
    };
     if(Number(input1.value%2!==0)){
-        outp.textContent=`number ${input1.value} is ODD`;
+        outp.textContent=`Number ${input1.value} is ODD`;
         result.appendChild(outp);
        return;
     }
     else{
-         outp.textContent=`number ${input1.value} is EVEN`;
+         outp.textContent=`Number ${input1.value} is EVEN`;
         result.appendChild(outp);
        
     }
@@ -49,15 +49,15 @@ function check02(){
     return;
    };
     if(Number(input1.value)>0){
-        outp.textContent=`number ${input1.value} is POSTIVE`;
+        outp.textContent=`Number ${input1.value} is POSITIVE`;
         result.appendChild(outp);
     }
     else if(Number(input1.value)<0){
-        outp.textContent=`number ${input1.value} is NEGATIVE`;
+        outp.textContent=`Number ${input1.value} is NEGATIVE`;
         result.appendChild(outp);
     }
     else{
-        outp.textContent=`number ${input1.value} is ZERO`;
+        outp.textContent=`Number ${input1.value} is ZERO`;
         result.appendChild(outp);
     }
 }
@@ -67,18 +67,18 @@ function check03(){
    };
     let value=Number(input1.value);
     if(value<=1){
-        outp.textContent=`number ${input1.value} is not PRIME`;
+        outp.textContent=`Number ${input1.value} is not PRIME`;
         result.appendChild(outp);
         return ;    
         }
     for(let i=2; i<value;i++){ 
         if(value%i==0){
-            outp.textContent=`number ${input1.value} is not PRIME`;
+            outp.textContent=`Number ${input1.value} is not PRIME`;
         result.appendChild(outp);
         return ;
         }
         }
-         outp.textContent=`number ${input1.value} is PRIME`;
+         outp.textContent=`Number ${input1.value} is PRIME`;
         result.appendChild(outp);
 }
 check1.addEventListener("click",check01);

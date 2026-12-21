@@ -13,7 +13,7 @@ function handleinput(){
     for(let input of inputs){
 if(input.value==""){
    
-error.textContent="fill all cource"
+error.textContent="Fill all cource"
         result.appendChild(error);
          setTimeout(() => {
         error.textContent=""

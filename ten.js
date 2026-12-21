@@ -4,7 +4,7 @@ const display=document.querySelector(".display");
 const button=document.createElement('button')
 function handleinput(){
     if(input.value.trim()==""){
-        display.textContent="filld can not be empty"
+        display.textContent="field can not be empty"
         setInterval(() => {
           display.remove();  
         }, 3000);

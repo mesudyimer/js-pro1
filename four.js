@@ -4,7 +4,7 @@ const result=document.querySelector(".res");
 const error=document.createElement('p')
 function handleinput(){
     if(input.value==""){
-   error.textContent="input filled can not be empty"
+   error.textContent="Input filled can not be empty"
    result.appendChild(error)
    setTimeout(() => {
     result.remove()
@@ -13,20 +13,22 @@ function handleinput(){
     }
     return true;
 }
-function checkP(){
-    if(!handleinput()){
+function checkP() {
+
+    if (!handleinput()) {
         return;
     }
-    
-    let value=(input.value).toLowerCase().replace(/\s/g, "");
-    for(let i=0;i<(value.length)/2;i++){
-    if(value[i]!==value[value.length-1-i]){
-        console.log("the word is not pallindrome")
-        return;
+
+    let value = input.value.toLowerCase().replace(/\s/g, "");
+
+    for (let i = 0; i < value.length / 2; i++) {
+
+        if (value[i] !== value[value.length - 1 - i]) {
+            result.textContent = "It is not a palindrome";
+            return;
+        }
     }
-     
-    }
-    console.log("the word is pallindrome")
-   
+
+    result.textContent = "It is a palindrome";
 }
 check.addEventListener("click",checkP)
